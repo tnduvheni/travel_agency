@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17232e">
+  <meta name="description" content="Find your South Africa with UniqueDelyle Travel. Discover stays and experiences across South Africa.">
+  <title>UniqueDelyle Travel — Find Your South Africa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="site-shell">
+
+  <!-- ═══════════════════════════════════════════
+       SITE HEADER / NAV
+  ════════════════════════════════════════════ -->
+  <header class="topbar">
+    <a class="brand" href="#explore" aria-label="UniqueDelyle Travel home">
+      <svg class="brand-mark" viewBox="0 0 64 42" aria-hidden="true">
+        <path d="M3 34 19 13 29 24 39 4 61 34H47L38 20 29 34H20L18 29 14 34Z" fill="#f47b24"/>
+        <path d="m19 13 7 7-7 8-7-7Z" fill="#f47b24"/>
+        <path d="m39 4 7 8-8 8-7-8Z" fill="#f47b24"/>
+      </svg>
+      <span class="brand-name">UNIQUEDELYLE</span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a class="active" href="#explore">Explore</a>
+      <a href="#stays">Stays</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#about">About</a>
+      <a href="#corporate">Corporate</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-button search-toggle" type="button" aria-label="Open search">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="10.8" cy="10.8" r="7.2"/>
+          <path d="m16 16 5 5"/>
+        </svg>
+      </button>
+      <span class="header-divider" aria-hidden="true"></span>
+      <a class="account-link" href="#contact">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="8" r="3.4"/>
+          <path d="M5.2 20c.4-3.6 2.8-5.5 6.8-5.5s6.4 1.9 6.8 5.5"/>
+        </svg>
+        <span>My UniqueDelyle</span>
+      </a>
+      <button class="icon-button menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="#explore">Explore</a>
+    <a href="#stays">Stays</a>
+    <a href="#experiences">Experiences</a>
+    <a href="#about">About</a>
+    <a href="#corporate">Corporate</a>
+    <a href="#contact">My UniqueDelyle</a>
+  </nav>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════
+         HERO
+    ════════════════════════════════════════════ -->
+    <section class="hero" id="explore" aria-label="Explore South Africa">
+      <div class="hero-photo" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow">FIND YOUR</p>
+        <h1>SOUTH AFRICA<span>.</span></h1>
+        <p class="hero-subtitle">From wild horizons to slow coastal mornings.</p>
+
+        <div class="booking-tabs" role="tablist" aria-label="Trip type">
+          <button class="booking-tab active" role="tab" aria-selected="true"  data-tab="stays"       type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            Stays
+          </button>
+          <button class="booking-tab"        role="tab" aria-selected="false" data-tab="flights"     type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21 4 19 4s-2 1-3.5 2.5L9 10 2.8 8.2l-1.5 1.5L7 14l-4 2 1 2 2.5-1L9 19.5l2.5-1 2 4 1.5-1.5Z"/></svg>
+            Flights
+          </button>
+          <button class="booking-tab"        role="tab" aria-selected="false" data-tab="experiences" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            Experiences
+          </button>
+        </div>
+
+        <form class="booking-panel" id="booking-form" novalidate>
+
+          <!-- ── STAYS fields ── -->
+          <div class="booking-field destination-field" data-panel="stays flights experiences">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+              <circle cx="12" cy="10" r="2.5"/>
+            </svg>
+            <div class="field-copy">
+              <label for="destination" id="destination-label">Where to?</label>
+              <input id="destination" type="text" placeholder="Search destinations…" autocomplete="off">
+            </div>
+          </div>
+
+          <div class="booking-field" data-panel="stays experiences">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="16" rx="2"/>
+              <path d="M16 3v4M8 3v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/>
+            </svg>
+            <div class="field-copy">
+              <label for="checkin" id="checkin-label">Check In</label>
+              <div class="date-wrap" id="checkin-wrap">
+                <input id="checkin" type="date" aria-label="Check-in date">
+                <span class="date-ph" aria-hidden="true">Select date</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-field" data-panel="stays experiences">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="16" rx="2"/>
+              <path d="M16 3v4M8 3v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/>
+            </svg>
+            <div class="field-copy">
+              <label for="checkout" id="checkout-label">Check Out</label>
+              <div class="date-wrap" id="checkout-wrap">
+                <input id="checkout" type="date" aria-label="Check-out date">
+                <span class="date-ph" aria-hidden="true">Select date</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── FLIGHTS fields ── -->
+          <div class="booking-field" data-panel="flights" style="display:none">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+              <circle cx="12" cy="10" r="2.5"/>
+            </svg>
+            <div class="field-copy">
+              <label for="flight-from">Flying from</label>
+              <input id="flight-from" type="text" placeholder="City or airport" autocomplete="off">
+            </div>
+          </div>
+
+          <div class="booking-field" data-panel="flights" style="display:none">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21 4 19 4s-2 1-3.5 2.5L9 10 2.8 8.2l-1.5 1.5L7 14l-4 2 1 2 2.5-1L9 19.5l2.5-1 2 4 1.5-1.5Z"/>
+            </svg>
+            <div class="field-copy">
+              <label for="depart-date">Departure</label>
+              <div class="date-wrap" id="depart-wrap">
+                <input id="depart-date" type="date" aria-label="Departure date">
+                <span class="date-ph" aria-hidden="true">Select date</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-field" data-panel="flights" style="display:none">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="16" rx="2"/>
+              <path d="M16 3v4M8 3v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/>
+            </svg>
+            <div class="field-copy">
+              <label for="return-date">Return</label>
+              <div class="date-wrap" id="return-wrap">
+                <input id="return-date" type="date" aria-label="Return date">
+                <span class="date-ph" aria-hidden="true">Select date</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── SHARED Guests / Travellers ── -->
+          <div class="booking-field guests-field" data-panel="stays flights experiences">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM20 8v6M23 11h-6"/>
+            </svg>
+            <div class="field-copy">
+              <label for="guests" id="guests-label">Guests</label>
+              <div class="select-wrap">
+                <select id="guests">
+                  <option>1 guest</option>
+                  <option>2 guests</option>
+                  <option>3 guests</option>
+                  <option>4 guests</option>
+                  <option>5 guests</option>
+                  <option>6+ guests</option>
+                </select>
+                <svg viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1.5 5 5 5-5"/></svg>
+              </div>
+            </div>
+          </div>
+
+          <button class="find-button" type="submit" id="find-button">
+            Find your stay <span aria-hidden="true">→</span>
+          </button>
+        </form>
+
+        <p class="booking-feedback" id="booking-feedback" role="status" aria-live="polite"></p>
+
+        <div class="local-note">
+          <span class="flag" aria-hidden="true">🇿🇦</span>
+          <span>Proudly South African travel</span>
+        </div>
+      </div>
+
+      <div class="destination-cards" id="destinations" aria-label="Featured destinations">
+        <a class="destination-card" href="#experiences">
+          <img src="assets/drakensberg.webp" alt="Mountain landscape in the Drakensberg">
+          <div class="card-gradient" aria-hidden="true"></div>
+          <div class="card-copy">
+            <strong>The Drakensberg</strong>
+            <small>Explore <span aria-hidden="true">→</span></small>
+          </div>
+        </a>
+        <a class="destination-card" href="#experiences">
+          <img src="assets/blyde-river-canyon.webp" alt="Blyde River Canyon aerial view">
+          <div class="card-gradient" aria-hidden="true"></div>
+          <div class="card-copy">
+            <strong>Blyde River Canyon</strong>
+            <small>Explore <span aria-hidden="true">→</span></small>
+          </div>
+        </a>
+        <a class="destination-card" href="#experiences">
+          <img src="assets/kruger-national-park.webp" alt="Giraffes in the Kruger National Park savannah">
+          <div class="card-gradient" aria-hidden="true"></div>
+          <div class="card-copy">
+            <strong>Kruger National Park</strong>
+            <small>Explore <span aria-hidden="true">→</span></small>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         OUR SERVICES
+    ════════════════════════════════════════════ -->
+    <section class="services-section" id="services" aria-labelledby="services-heading">
+      <div class="services-header">
+        <h2 class="services-title" id="services-heading">Our<br>Services</h2>
+        <div class="services-intro">
+          <p class="section-kicker">WHAT WE OFFER</p>
+          <p class="services-lead">Everything you need for a journey worth remembering.</p>
+        </div>
+      </div>
+
+      <div class="services-grid">
+
+        <a class="service-card" href="#contact">
+          <div class="service-card-img" style="background-image:url('assets/images/service-flights.jpg')" aria-hidden="true"></div>
+          <div class="service-card-overlay" aria-hidden="true"></div>
+          <div class="service-card-body">
+            <span class="service-num" aria-hidden="true">01</span>
+            <div class="service-card-foot">
+              <h3>Flight bookings</h3>
+              <p>Local and international flights, helping travellers find suitable routes and fares.</p>
+              <span class="service-arrow" aria-hidden="true">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="service-card" href="#stays">
+          <div class="service-card-img" style="background-image:url('assets/images/service-accommodation.jpg')" aria-hidden="true"></div>
+          <div class="service-card-overlay" aria-hidden="true"></div>
+          <div class="service-card-body">
+            <span class="service-num" aria-hidden="true">02</span>
+            <div class="service-card-foot">
+              <h3>Accommodation</h3>
+              <p>Hotels, resorts, lodges and carefully selected places to stay.</p>
+              <span class="service-arrow" aria-hidden="true">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="service-card" href="#experiences">
+          <div class="service-card-img" style="background-image:url('assets/images/service-experiences.jpg')" aria-hidden="true"></div>
+          <div class="service-card-overlay" aria-hidden="true"></div>
+          <div class="service-card-body">
+            <span class="service-num" aria-hidden="true">03</span>
+            <div class="service-card-foot">
+              <h3>Travel experiences</h3>
+              <p>Safaris, sightseeing, excursions and customised travel itineraries.</p>
+              <span class="service-arrow" aria-hidden="true">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="service-card" href="#contact">
+          <div class="service-card-img" style="background-image:url('assets/images/service-ground-transport.jpg')" aria-hidden="true"></div>
+          <div class="service-card-overlay" aria-hidden="true"></div>
+          <div class="service-card-body">
+            <span class="service-num" aria-hidden="true">04</span>
+            <div class="service-card-foot">
+              <h3>Ground transportation</h3>
+              <p>Airport transfers, private transport and travel arrangements between destinations.</p>
+              <span class="service-arrow" aria-hidden="true">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="service-card" href="#corporate">
+          <div class="service-card-img" style="background-image:url('assets/images/service-corporate.jpg')" aria-hidden="true"></div>
+          <div class="service-card-overlay" aria-hidden="true"></div>
+          <div class="service-card-body">
+            <span class="service-num" aria-hidden="true">05</span>
+            <div class="service-card-foot">
+              <h3>Corporate travel</h3>
+              <p>Business trips, conferences, accommodation and corporate event coordination.</p>
+              <span class="service-arrow" aria-hidden="true">→</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="service-card" href="#contact">
+          <div class="service-card-img" style="background-image:url('assets/images/service-travel-management.jpg')" aria-hidden="true"></div>
+          <div class="service-card-overlay" aria-hidden="true"></div>
+          <div class="service-card-body">
+            <span class="service-num" aria-hidden="true">06</span>
+            <div class="service-card-foot">
+              <h3>Travel management</h3>
+              <p>Personalised trip planning and coordinated arrangements from beginning to end.</p>
+              <span class="service-arrow" aria-hidden="true">→</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         WHY CHOOSE US
+    ════════════════════════════════════════════ -->
+    <section class="why-section" id="why" aria-labelledby="why-heading">
+      <div class="why-header">
+        <p class="section-kicker">WHY CHOOSE US</p>
+        <h2 id="why-heading">More than a booking.<br>A better way to travel.</h2>
+        <p class="why-lead">UniqueDelyle Travel Agency goes beyond basic bookings. We use industry connections to provide experiences, protection, and perks you can't get alone.</p>
+      </div>
+
+      <div class="why-grid">
+
+        <article class="why-card">
+          <div class="why-card-media">
+            <img src="assets/images/why-planning.jpg" alt="Calendar and notebook representing travel planning" loading="lazy">
+          </div>
+          <div class="why-card-body">
+            <p class="why-card-tag">01 / Planning</p>
+            <h3>Time-saving planning</h3>
+            <p class="why-card-text">Your time is valuable. Avoid spending it searching; we curate your perfect vacation options so you don't have to spend hours online.</p>
+            <blockquote class="why-quote">
+              <p>"Yho! This agency saved me so much time. I didn't have to stress about anything. Va ndzi pfunile swinene! Highly recommend."</p>
+              <footer>
+                <span class="why-quote-name">Thabo M.</span>
+                <span class="why-quote-meta">Verified Client</span>
+              </footer>
+            </blockquote>
+          </div>
+        </article>
+
+        <article class="why-card">
+          <div class="why-card-media">
+            <img src="assets/images/why-value.jpg" alt="Luxury resort pool representing superior travel products" loading="lazy">
+          </div>
+          <div class="why-card-body">
+            <p class="why-card-tag">02 / Value</p>
+            <h3>Superior market products</h3>
+            <p class="why-card-text">We know the market inside out. We match you with better products and packages than you can typically find on public booking sites.</p>
+            <blockquote class="why-quote">
+              <p>"I got a deal that I couldn't find anywhere else. The package was top class. Inkomu swinene for the great service!"</p>
+              <footer>
+                <span class="why-quote-name">Lerato K.</span>
+                <span class="why-quote-meta">Verified Client</span>
+              </footer>
+            </blockquote>
+          </div>
+        </article>
+
+        <article class="why-card">
+          <div class="why-card-media">
+            <img src="assets/images/why-tools.jpg" alt="Data dashboard representing exclusive travel tools" loading="lazy">
+          </div>
+          <div class="why-card-body">
+            <p class="why-card-tag">03 / Access</p>
+            <h3>Exclusive tools access</h3>
+            <p class="why-card-text">We use professional industry systems and tools that the average consumer cannot access, to secure better routes and deals.</p>
+            <blockquote class="why-quote">
+              <p>"Their system found flights when everything looked fully booked. Vutlhari bya vona byi pfuna swinene. Expert levels!"</p>
+              <footer>
+                <span class="why-quote-name">Sipho D.</span>
+                <span class="why-quote-meta">Verified Client</span>
+              </footer>
+            </blockquote>
+          </div>
+        </article>
+
+        <article class="why-card">
+          <div class="why-card-media">
+            <img src="assets/images/why-vip.jpg" alt="Luxury hotel room representing VIP upgrades and perks" loading="lazy">
+          </div>
+          <div class="why-card-body">
+            <p class="why-card-tag">04 / Perks</p>
+            <h3>VIP upgrades &amp; seats</h3>
+            <p class="why-card-text">Unlock better airline seats, added amenities, complimentary room upgrades, and hard-to-get event tickets.</p>
+            <blockquote class="why-quote">
+              <p>"Manje, the VIP treatment was on another level. Room upgrades and better seats? Ndzi tsakile ngopfu!"</p>
+              <footer>
+                <span class="why-quote-name">Nolwazi Z.</span>
+                <span class="why-quote-meta">Verified Client</span>
+              </footer>
+            </blockquote>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         ABOUT OUR COMPANY
+    ════════════════════════════════════════════ -->
+    <section class="about-section" id="about" aria-labelledby="about-heading">
+      <div class="about-header">
+        <p class="section-kicker">ABOUT OUR COMPANY</p>
+        <h2 id="about-heading">More than a travel agency.<br>A journey built on trust.</h2>
+      </div>
+
+      <div class="about-grid">
+
+        <article class="about-panel">
+          <div class="about-panel-inner">
+            <span class="about-panel-num" aria-hidden="true">01</span>
+            <h3 class="about-panel-title">The Journey</h3>
+            <p>It all began in February 2018, when our founder, Magdeline Mohotsi, established UniqueDelyle Travel Agency with a singular purpose: to place the traveller's best interest at the heart of every journey. In an industry often focused on transactions, we chose to focus on experiences of a lifetime.</p>
+            <p>From day one, we haven't just been booking flights — we've been building relationships. Whether serving an individual exploring the world or a corporate giant closing a deal, we work tirelessly to match prices, secure suppliers, and ensure world-class travel doesn't leave a hole in your pocket.</p>
+          </div>
+        </article>
+
+        <article class="about-panel">
+          <div class="about-panel-inner">
+            <span class="about-panel-num" aria-hidden="true">02</span>
+            <h3 class="about-panel-title">Our Vision</h3>
+            <p>We are driven by a dream that reaches far beyond our borders. Our vision is to build a brand that becomes the number one choice for both individual and corporate clients across the whole of Africa.</p>
+            <p>We believe this future is built on four non-negotiable pillars:</p>
+            <ul class="about-pillars">
+              <li><span class="pillar-icon" aria-hidden="true">◆</span>Integrity</li>
+              <li><span class="pillar-icon" aria-hidden="true">◆</span>Service</li>
+              <li><span class="pillar-icon" aria-hidden="true">◆</span>Excellence</li>
+              <li><span class="pillar-icon" aria-hidden="true">◆</span>Teamwork</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="about-panel">
+          <div class="about-panel-inner">
+            <span class="about-panel-num" aria-hidden="true">03</span>
+            <h3 class="about-panel-title">Our Mission</h3>
+            <p>Every day, we step into the office with a clear goal. Our mission is to provide professional and trusted travel services that assist individuals, businesses, and non-profits in organising seamless journeys.</p>
+            <p>We are on a path to position UniqueDelyle as a leading brand in African travel, with the concrete goal of ranking among the top 20 travel agencies in South Africa within our first decade of operation.</p>
+          </div>
+        </article>
+
+        <article class="about-panel">
+          <div class="about-panel-inner">
+            <span class="about-panel-num" aria-hidden="true">04</span>
+            <h3 class="about-panel-title">Our Promise</h3>
+            <p>At UniqueDelyle, you come first. Everything we do — from securing that difficult visa to finding the perfect conference venue — is guided by professional ethics and a commitment to sustainability.</p>
+            <p>We don't just want to meet your expectations; we work hard to surpass them, precisely and completely.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="about-visuals">
+        <figure class="about-visual about-visual--main">
+          <img src="assets/images/about-company.jpg" alt="Traveller overlooking a scenic destination, representing curated journeys" loading="lazy">
+          <figcaption>Journeys planned with care, from start to return.</figcaption>
+        </figure>
+        <figure class="about-visual">
+          <img src="assets/images/about-journey.jpg" alt="Lush green landscape representing the beauty of travel across Africa" loading="lazy">
+          <figcaption>Rooted in South Africa, reaching across Africa.</figcaption>
+        </figure>
+      </div>
+
+      <div class="about-cta">
+        <p class="about-cta-text">Discover how we can make your next trip seamless. Download our Company Profile for a detailed look at our vision, team, and the value we bring to every journey.</p>
+        <a class="about-cta-btn" href="#contact">Get in touch <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         VIDEO SHOWCASE
+    ════════════════════════════════════════════ -->
+    <section class="video-banner" aria-labelledby="video-heading">
+      <div class="video-banner-media" aria-hidden="true">
+        <iframe
+          src="https://www.youtube.com/embed/VUEk8SRECXY?autoplay=1&mute=1&controls=0&loop=1&playlist=VUEk8SRECXY&playsinline=1&start=20&modestbranding=1&rel=0&iv_load_policy=3&disablekb=1"
+          title="South Africa travel montage"
+          frameborder="0"
+          allow="autoplay; encrypted-media; picture-in-picture"
+          referrerpolicy="strict-origin-when-cross-origin"
+          tabindex="-1"
+          loading="lazy"></iframe>
+      </div>
+      <div class="video-banner-shade" aria-hidden="true"></div>
+      <div class="video-banner-content">
+        <p class="section-kicker">SOUTH AFRICA IN MOTION</p>
+        <h2 id="video-heading">Every journey tells a story.</h2>
+        <p class="video-banner-text">From city lights to wild horizons — see the South Africa we love to share.</p>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         COMPANY GALLERY
+    ════════════════════════════════════════════ -->
+    <section class="gallery-section" id="stays" aria-labelledby="gallery-heading">
+      <div class="gallery-header">
+        <div class="gallery-header-left">
+          <p class="section-kicker">OUR SOUTH AFRICA</p>
+          <h2 id="gallery-heading">The places we<br>love to share.</h2>
+        </div>
+        <p class="gallery-lead">From the mountains of the Drakensberg to the warm Indian Ocean coast — these are the destinations we know by heart.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <a class="gallery-item gallery-item--tall" href="#experiences">
+          <img src="assets/drakensberg.webp" alt="The Drakensberg mountain range" loading="lazy">
+          <div class="gallery-item-overlay" aria-hidden="true"></div>
+          <div class="gallery-item-label">
+            <strong>The Drakensberg</strong>
+            <span>KwaZulu-Natal</span>
+          </div>
+        </a>
+        <a class="gallery-item" href="#experiences">
+          <img src="assets/kruger-national-park.webp" alt="Kruger National Park wildlife" loading="lazy">
+          <div class="gallery-item-overlay" aria-hidden="true"></div>
+          <div class="gallery-item-label">
+            <strong>Kruger National Park</strong>
+            <span>Limpopo &amp; Mpumalanga</span>
+          </div>
+        </a>
+        <a class="gallery-item" href="#experiences">
+          <img src="assets/south-africa-coast.webp" alt="South Africa coastline" loading="lazy">
+          <div class="gallery-item-overlay" aria-hidden="true"></div>
+          <div class="gallery-item-label">
+            <strong>The Coast</strong>
+            <span>Eastern Cape</span>
+          </div>
+        </a>
+        <a class="gallery-item gallery-item--wide" href="#experiences">
+          <img src="assets/blyde-river-canyon.webp" alt="Blyde River Canyon aerial view" loading="lazy">
+          <div class="gallery-item-overlay" aria-hidden="true"></div>
+          <div class="gallery-item-label">
+            <strong>Blyde River Canyon</strong>
+            <span>Mpumalanga</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         TRUSTED BY EXPERTS
+    ════════════════════════════════════════════ -->
+    <section class="trust-section" id="corporate" aria-labelledby="trust-heading">
+      <div class="trust-inner">
+
+        <div class="trust-header">
+          <p class="section-kicker">TRUSTED BY EXPERTS</p>
+          <h2 id="trust-heading">Backed by industry<br>credentials &amp; experience.</h2>
+          <p class="trust-lead">UniqueDelyle Travel Agency is fully accredited and operates with the professional standards that give both individuals and corporates complete confidence in every booking.</p>
+        </div>
+
+        <div class="trust-stats">
+          <div class="trust-stat">
+            <span class="trust-stat-number">2018</span>
+            <span class="trust-stat-label">Founded</span>
+          </div>
+          <div class="trust-stat">
+            <span class="trust-stat-number">6+</span>
+            <span class="trust-stat-label">Years in business</span>
+          </div>
+          <div class="trust-stat">
+            <span class="trust-stat-number">100%</span>
+            <span class="trust-stat-label">Client-first approach</span>
+          </div>
+          <div class="trust-stat">
+            <span class="trust-stat-number">Top&nbsp;20</span>
+            <span class="trust-stat-label">SA agencies goal</span>
+          </div>
+        </div>
+
+        <div class="trust-logos" aria-label="Accreditations and partners">
+          <p class="trust-logos-label">Accredited by &amp; trusted by</p>
+          <div class="trust-logo-row">
+            <img src="assets/partners/partner-8.png" alt="Accreditation partner logo" loading="lazy">
+            <img src="assets/partners/partner-7.png" alt="Accreditation partner logo" loading="lazy">
+            <img src="assets/partners/partner-6.png" alt="Accreditation partner logo" loading="lazy">
+            <img src="assets/partners/partner-3.png" alt="Client partner logo" loading="lazy">
+            <img src="assets/partners/partner-kulu.png" alt="Kulu Civils logo" loading="lazy">
+            <img src="assets/partners/partner-4.png" alt="Client partner logo" loading="lazy">
+            <img src="assets/partners/partner-5.png" alt="Client partner logo" loading="lazy">
+            <img src="assets/partners/partner-transport.png" alt="Transport and Community Safety logo" loading="lazy">
+          </div>
+        </div>
+
+        <div class="trust-pillars">
+
+          <div class="trust-pillar">
+            <div class="trust-pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/>
+              </svg>
+            </div>
+            <h3>Fully accredited</h3>
+            <p>We operate under full industry accreditation, giving you legal protection and peace of mind on every booking.</p>
+          </div>
+
+          <div class="trust-pillar">
+            <div class="trust-pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/>
+              </svg>
+            </div>
+            <h3>Global supplier network</h3>
+            <p>Relationships with international airlines, hotel groups, and ground operators mean better rates and access for you.</p>
+          </div>
+
+          <div class="trust-pillar">
+            <div class="trust-pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3>Corporate specialists</h3>
+            <p>Dedicated corporate travel management for businesses of all sizes — from SMEs to large organisations across South Africa.</p>
+          </div>
+
+          <div class="trust-pillar">
+            <div class="trust-pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.63 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92Z"/>
+              </svg>
+            </div>
+            <h3>24/7 support</h3>
+            <p>Travel doesn't keep office hours and neither do we. Our team is reachable when you need us most — before, during, and after your trip.</p>
+          </div>
+
+          <div class="trust-pillar">
+            <div class="trust-pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+            <h3>Transparent pricing</h3>
+            <p>No hidden fees. We show you exactly what you're paying for and work to get you the best value on the market.</p>
+          </div>
+
+          <div class="trust-pillar">
+            <div class="trust-pillar-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5Z"/>
+                <path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <h3>End-to-end management</h3>
+            <p>From the first enquiry to your return home — we coordinate every detail so your journey runs without friction.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         CONTACT US
+    ════════════════════════════════════════════ -->
+    <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="contact-inner">
+
+        <div class="contact-info">
+          <p class="section-kicker">GET IN TOUCH</p>
+          <h2 id="contact-heading">Let's plan your<br>next journey.</h2>
+          <p class="contact-lead">Whether you're booking a solo escape, a family holiday, or a full corporate travel programme — we're ready to help. Reach out and we'll get back to you within one business day.</p>
+
+          <figure class="contact-photo">
+            <img src="assets/images/contact-travel.jpg" alt="Scenic South African road at golden hour" loading="lazy">
+          </figure>
+
+          <ul class="contact-details">
+            <li>
+              <span class="contact-detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.63 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92Z"/>
+                </svg>
+              </span>
+              <div>
+                <span class="contact-detail-label">Phone</span>
+                <a href="tel:+27000000000" class="contact-detail-value">+27 (0) 00 000 0000</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact-detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+              </span>
+              <div>
+                <span class="contact-detail-label">Email</span>
+                <a href="mailto:info@uniquedelyletravel.co.za" class="contact-detail-value">info@uniquedelyletravel.co.za</a>
+              </div>
+            </li>
+            <li>
+              <span class="contact-detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/>
+                  <circle cx="12" cy="10" r="2.5"/>
+                </svg>
+              </span>
+              <div>
+                <span class="contact-detail-label">Location</span>
+                <span class="contact-detail-value">South Africa</span>
+              </div>
+            </li>
+            <li>
+              <span class="contact-detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </span>
+              <div>
+                <span class="contact-detail-label">Office hours</span>
+                <span class="contact-detail-value">Mon – Fri, 8:00 – 17:00</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="contact-form-row">
+            <div class="contact-form-field">
+              <label for="cf-name">Full name</label>
+              <input id="cf-name" type="text" placeholder="Thabo Mokoena" autocomplete="name">
+            </div>
+            <div class="contact-form-field">
+              <label for="cf-email">Email address</label>
+              <input id="cf-email" type="email" placeholder="you@example.com" autocomplete="email">
+            </div>
+          </div>
+          <div class="contact-form-field">
+            <label for="cf-phone">Phone number <span class="contact-form-optional">(optional)</span></label>
+            <input id="cf-phone" type="tel" placeholder="+27 …" autocomplete="tel">
+          </div>
+          <div class="contact-form-field">
+            <label for="cf-type">Type of enquiry</label>
+            <div class="contact-select-wrap">
+              <select id="cf-type">
+                <option value="">Select a service…</option>
+                <option>Flight booking</option>
+                <option>Accommodation</option>
+                <option>Travel experience / safari</option>
+                <option>Ground transportation</option>
+                <option>Corporate travel</option>
+                <option>Travel management</option>
+                <option>General enquiry</option>
+              </select>
+              <svg viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1.5 5 5 5-5"/></svg>
+            </div>
+          </div>
+          <div class="contact-form-field">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" rows="4" placeholder="Tell us about your trip, travel dates, number of travellers, and anything else that helps us plan for you…"></textarea>
+          </div>
+          <button class="contact-submit" type="submit">
+            Send enquiry <span aria-hidden="true">→</span>
+          </button>
+          <p class="contact-form-feedback" id="contact-feedback" role="status" aria-live="polite"></p>
+        </form>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         FOOTER
+    ════════════════════════════════════════════ -->
+    <footer class="site-footer" id="experiences">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="#explore" aria-label="UniqueDelyle Travel home">
+            <svg class="brand-mark" viewBox="0 0 64 42" aria-hidden="true">
+              <path d="M3 34 19 13 29 24 39 4 61 34H47L38 20 29 34H20L18 29 14 34Z" fill="#f47b24"/>
+              <path d="m19 13 7 7-7 8-7-7Z" fill="#f47b24"/>
+              <path d="m39 4 7 8-8 8-7-8Z" fill="#f47b24"/>
+            </svg>
+            <span class="brand-name">UNIQUEDELYLE</span>
+          </a>
+          <p class="footer-tagline">Proudly South African travel, built on trust.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <div class="footer-nav-col">
+            <h4>Explore</h4>
+            <a href="#explore">Home</a>
+            <a href="#about">About us</a>
+            <a href="#why">Why choose us</a>
+            <a href="#corporate">Corporate travel</a>
+          </div>
+          <div class="footer-nav-col">
+            <h4>Services</h4>
+            <a href="#services">Flight bookings</a>
+            <a href="#services">Accommodation</a>
+            <a href="#services">Travel experiences</a>
+            <a href="#services">Travel management</a>
+          </div>
+          <div class="footer-nav-col">
+            <h4>Contact</h4>
+            <a href="mailto:info@uniquedelyletravel.co.za">Email us</a>
+            <a href="tel:+27000000000">Call us</a>
+            <a href="#contact">Send an enquiry</a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="footer-year"></span> UniqueDelyle Travel Agency. All rights reserved.</p>
+        <p class="footer-flag"><span aria-hidden="true">🇿🇦</span> Proudly South African</p>
+      </div>
+    </footer>
+
+  </main>
+
+</div><!-- /.site-shell -->
+<script src="script.js"></script>
+</body>
+</html>
