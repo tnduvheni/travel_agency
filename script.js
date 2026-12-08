@@ -1,14 +1,31 @@
 const menuButton = document.querySelector('.menu-toggle');
 const mobileNav = document.querySelector('.mobile-nav');
+const setMenu = open => {
+  mobileNav?.classList.toggle('open', open);
+  menuButton?.setAttribute('aria-expanded', String(open));
+  menuButton?.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  document.body.style.overflow = open ? 'hidden' : '';
+};
+
 menuButton?.addEventListener('click', () => {
-  const isOpen = mobileNav.classList.toggle('open');
-  menuButton.setAttribute('aria-expanded', String(isOpen));
-  menuButton.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+  setMenu(!mobileNav.classList.contains('open'));
 });
-mobileNav?.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-  mobileNav.classList.remove('open');
-  menuButton?.setAttribute('aria-expanded', 'false');
-}));
+mobileNav?.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+
+// Close nav on outside tap
+document.addEventListener('click', e => {
+  if (!mobileNav?.classList.contains('open')) return;
+  if (mobileNav.contains(e.target) || menuButton?.contains(e.target)) return;
+  setMenu(false);
+});
+
+// Close nav with Escape, or when rotating/resizing to desktop layout
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') setMenu(false);
+});
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 760 && mobileNav?.classList.contains('open')) setMenu(false);
+});
 
 document.querySelector('.search-toggle')?.addEventListener('click', () => {
   document.querySelector('#destination')?.focus();
